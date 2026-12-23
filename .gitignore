@@ -1,0 +1,22 @@
+# OS / editor
+.DS_*
+.idea/
+.vscode/
+
+# Python
+*.py[cod]
+.venv/
+
+# Node
+node_modules/
+dist/
+*.log
+
+# Bake / QA output
+template/dimillian-studio/baker/path_tracer
+template/dimillian-studio/baker/baked_test/
+runs/
+
+# Secrets
+.env
+.env.*

@@ -1,0 +1,8 @@
+{
+  "name": "dimillian-studio",
+  "version": "0.1.0",
+  "author": "Evan (fanhhh1103)",
+  "license": "MIT",
+  "repository": "https://github.com/fanhhh1103/dimillian-studio-skill",
+  "description": "First-principles browser 3D studio workflow for coding agents: concept anchors, window.__DIMILLIAN__ probe, offline C++17 path-traced GI, Anti-Sticker PBR, procedural Web Audio and Playwright visual QA. 面向编码代理的浏览器 3D 工作室流程。"
+}

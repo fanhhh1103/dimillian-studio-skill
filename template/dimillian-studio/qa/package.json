@@ -1,0 +1,13 @@
+{
+  "name": "dimillian-studio-qa",
+  "private": true,
+  "type": "module",
+  "description": "Dimillian 3D Studio Playwright 门禁三件套（锚点拍图、10 微米门框防闪屏、90 帧性能采样），另含真实操控旅程测试与音频录制。使用 Playwright 管理的无头 Chromium。",
+  "scripts": {
+    "install-browser": "playwright-core install chromium-headless-shell"
+  },
+  "dependencies": {
+    "playwright-core": "^1.52.0",
+    "pngjs": "^7.0.0"
+  }
+}
